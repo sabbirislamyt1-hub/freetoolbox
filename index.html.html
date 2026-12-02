@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FreeToolBox offers free online text, image, SEO, developer, calculator and converter tools. Fast, simple and mobile-friendly.">
+<meta name="keywords" content="free online tools, text tools, image compressor, JSON formatter, password generator, calculator">
+<meta name="theme-color" content="#5b5ce2">
+<title>FreeToolBox - Free Online Tools</title>
+<style>
+:root{--bg:#f6f7fb;--surface:#fff;--text:#17182b;--muted:#697087;--primary:#5b5ce2;--primary2:#7778f4;--border:#e7e9f2;--shadow:0 12px 35px rgba(25,28,70,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:20;backdrop-filter:blur(12px)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:22px;font-weight:850;letter-spacing:-.8px}.brand span{color:var(--primary)}.navlinks{display:flex;gap:22px;color:var(--muted);font-weight:600}.navlinks a:hover{color:var(--primary)}
+.hero{padding:66px 0 38px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#e6e7ff 0,transparent 65%)}
+.eyebrow{display:inline-block;padding:6px 12px;border-radius:30px;background:#ececff;color:var(--primary);font-weight:750;font-size:12px;letter-spacing:.4px}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.1;letter-spacing:-2px;margin:17px 0 12px}.hero p{color:var(--muted);max-width:650px;margin:0 auto 24px;font-size:17px}
+.searchwrap{max-width:610px;margin:auto;position:relative}.searchwrap input{width:100%;padding:17px 20px 17px 48px;border:1px solid #dfe1f0;border-radius:14px;background:#fff;box-shadow:var(--shadow);font-size:15px;outline:none}.searchwrap input:focus{border-color:var(--primary)}.searchicon{position:absolute;left:18px;top:12px;font-size:22px;color:var(--muted)}
+main{padding:30px 0 70px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:18px 0}.sectionhead h2{margin:0;font-size:25px;letter-spacing:-.6px}.sectionhead p{margin:3px 0 0;color:var(--muted)}
+.categories{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0}.chip{border:1px solid var(--border);background:#fff;padding:8px 14px;border-radius:30px;color:#555c73;cursor:pointer;font-weight:650}.chip.active,.chip:hover{background:var(--primary);border-color:var(--primary);color:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.toolcard{background:var(--surface);border:1px solid var(--border);border-radius:17px;padding:19px;box-shadow:0 4px 18px rgba(25,28,70,.035);transition:.2s;cursor:pointer;text-align:left}.toolcard:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c8c9fb}.toolicon{width:43px;height:43px;display:grid;place-items:center;border-radius:12px;background:#eeeeff;font-size:22px;margin-bottom:12px}.toolcard h3{margin:0 0 4px;font-size:17px}.toolcard p{margin:0;color:var(--muted);font-size:13px}
+.panel{display:none;background:#fff;border:1px solid var(--border);border-radius:20px;padding:25px;margin:24px 0;box-shadow:var(--shadow)}.panel.show{display:block}.paneltop{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}.paneltop h2{margin:0;font-size:23px}.close{border:0;background:#f0f1f7;border-radius:9px;padding:8px 12px;cursor:pointer;font-weight:700}
+.toolarea{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{margin-bottom:14px}.field label{display:block;font-weight:700;margin-bottom:6px}.field input,.field textarea,.field select{width:100%;padding:12px 13px;border:1px solid #dfe1ec;border-radius:10px;font:inherit;outline:none;background:#fff}.field textarea{min-height:140px;resize:vertical}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--primary)}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0}.btn{border:0;border-radius:10px;padding:11px 16px;background:var(--primary);color:#fff;font-weight:750;cursor:pointer}.btn:hover{background:#4849c9}.btn.secondary{background:#eff0ff;color:var(--primary)}.result{background:#f7f8fc;border:1px solid var(--border);border-radius:11px;padding:13px;min-height:48px;white-space:pre-wrap;overflow-wrap:anywhere}.hint{font-size:13px;color:var(--muted)}.stats{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-top:9px}.stat strong{color:var(--text)}
+footer{background:#17182b;color:#d9daea;padding:35px 0;text-align:center}footer p{color:#aeb1c9;margin:6px}
+.hidden{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.toolarea{grid-template-columns:1fr}.navlinks{display:none}.hero{padding:48px 0 28px}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.panel{padding:17px}.sectionhead{align-items:start;flex-direction:column}.nav{height:62px}}
+</style>
+</head>
+<body>
+<header><div class="container nav"><a class="brand" href="#">Free<span>ToolBox</span></a><nav class="navlinks"><a href="#tools">All Tools</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<section class="hero"><div class="container"><span class="eyebrow">SIMPLE • FAST • FREE</span><h1>All the tools you need,<br><span style="color:var(--primary)">in one place.</span></h1><p>Useful online tools for text, images, developers, SEO and everyday calculations. No sign-up required.</p><div class="searchwrap"><span class="searchicon">⌕</span><input id="search" type="search" placeholder="Search tools (e.g. JSON, password, image)..."></div></div></section>
+<main class="container" id="tools">
+<div class="sectionhead"><div><h2>Explore Free Tools</h2><p>Choose a tool to get started.</p></div><span class="hint" id="count"></span></div>
+<div class="categories" id="categories"></div>
+<div class="grid" id="toolGrid"></div>
+<section class="panel" id="panel"><div class="paneltop"><h2 id="toolTitle">Tool</h2><button class="close" id="closePanel">✕ Close</button></div><div id="toolUI"></div></section>
+<section id="about" style="margin-top:55px"><h2>About FreeToolBox</h2><p style="color:var(--muted);max-width:760px">FreeToolBox is a collection of simple browser-based utilities. Most tools process your input locally in your browser. Do not enter sensitive information into any online tool unless you understand how it is processed.</p></section>
+<section id="contact" style="margin-top:30px"><h2>Contact</h2><p style="color:var(--muted)">Add your real contact email here before publishing: <strong>your-email@example.com</strong></p></section>
+</main>
+<footer><div class="container"><strong>FreeToolBox</strong><p>Free online tools for everyday tasks.</p><p>© <span id="year"></span> FreeToolBox. All rights reserved.</p></div></footer>
+<script>
+const tools=[
+{id:'word',name:'Word Counter',cat:'Text',icon:'📝',desc:'Count words, characters and sentences.'},
+{id:'case',name:'Case Converter',cat:'Text',icon:'🔠',desc:'Convert text to upper, lower and title case.'},
+{id:'duplicates',name:'Remove Duplicate Lines',cat:'Text',icon:'🧹',desc:'Remove repeated lines from text.'},
+{id:'reverse',name:'Reverse Text',cat:'Text',icon:'↔️',desc:'Reverse text or the order of words.'},
+{id:'json',name:'JSON Formatter',cat:'Developer',icon:'{ }',desc:'Format, validate and minify JSON.'},
+{id:'base64',name:'Base64 Encoder / Decoder',cat:'Developer',icon:'🔐',desc:'Encode or decode Base64 text.'},
+{id:'url',name:'URL Encoder / Decoder',cat:'Developer',icon:'🔗',desc:'Encode or decode URL components.'},
+{id:'html',name:'HTML Entity Encoder',cat:'Developer',icon:'</>',desc:'Escape or unescape HTML characters.'},
+{id:'password',name:'Password Generator',cat:'Security',icon:'🔑',desc:'Create strong random passwords.'},
+{id:'age',name:'Age Calculator',cat:'Calculator',icon:'🎂',desc:'Calculate age from date of birth.'},
+{id:'percent',name:'Percentage Calculator',cat:'Calculator',icon:'％',desc:'Find a percentage of any number.'},
+{id:'bmi',name:'BMI Calculator',cat:'Calculator',icon:'⚖️',desc:'Calculate body mass index.'},
+{id:'units',name:'Length Converter',cat:'Converter',icon:'📏',desc:'Convert metric and imperial lengths.'},
+{id:'temp',name:'Temperature Converter',cat:'Converter',icon:'🌡️',desc:'Convert Celsius, Fahrenheit and Kelvin.'},
+{id:'image',name:'Image Compressor',cat:'Image',icon:'🖼️',desc:'Resize and compress images in your browser.'},
+{id:'qr',name:'QR Code Generator',cat:'Other',icon:'▦',desc:'Create a QR code from text or a link.'}
+];
+const cats=['All',...new Set(tools.map(t=>t.cat))];let activeCat='All';
+const grid=document.getElementById('toolGrid'),search=document.getElementById('search');
+document.getElementById('year').textContent=new Date().getFullYear();
+function renderCats(){document.getElementById('categories').innerHTML=cats.map(c=>`<button class="chip ${c===activeCat?'active':''}" data-cat="${c}">${c}</button>`).join('');document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{activeCat=b.dataset.cat;renderCats();renderTools()})}
+function renderTools(){let q=search.value.toLowerCase();let list=tools.filter(t=>(activeCat==='All'||t.cat===activeCat)&&(t.name+' '+t.desc+' '+t.cat).toLowerCase().includes(q));grid.innerHTML=list.map(t=>`<button class="toolcard" data-id="${t.id}"><div class="toolicon">${t.icon}</div><h3>${t.name}</h3><p>${t.desc}</p></button>`).join('')||'<p>No tools found. Try another search.</p>';document.getElementById('count').textContent=list.length+' tools';document.querySelectorAll('.toolcard').forEach(b=>b.onclick=()=>openTool(b.dataset.id))}
+search.addEventListener('input',renderTools);renderCats();renderTools();
+const panel=document.getElementById('panel'),ui=document.getElementById('toolUI');
+document.getElementById('closePanel').onclick=()=>panel.classList.remove('show');
+function openTool(id){let t=tools.find(x=>x.id===id);document.getElementById('toolTitle').textContent=t.name;ui.innerHTML=toolMarkup(id);panel.classList.add('show');panel.scrollIntoView({behavior:'smooth',block:'start'});wire(id)}
+function toolMarkup(id){
+const ta=(ph='Enter or paste text here...')=>`<div class="field"><label>Your text</label><textarea id="input" placeholder="${ph}"></textarea></div>`;
+const result='<div class="field"><label>Result</label><div class="result" id="result">Your result will appear here.</div><div class="actions"><button class="btn secondary" id="copy">Copy result</button></div></div>';
+switch(id){
+case'word':return `<div class="toolarea">${ta()}<div><div class="field"><label>Statistics</label><div class="result" id="stats">Words: 0\nCharacters: 0\nCharacters (no spaces): 0\nSentences: 0\nParagraphs: 0</div></div></div></div>`;
+case'case':return `${ta()}<div class="actions"><button class="btn" data-case="upper">UPPERCASE</button><button class="btn" data-case="lower">lowercase</button><button class="btn" data-case="title">Title Case</button><button class="btn secondary" data-case="sentence">Sentence case</button></div>${result}`;
+case'duplicates':case'reverse':return `${ta()}<div class="actions">${id==='duplicates'?'<button class="btn" id="run">Remove duplicates</button>':'<button class="btn" id="run">Reverse characters</button><button class="btn secondary" id="words">Reverse word order</button>'}</div>${result}`;
+case'json':return `${ta('Paste JSON here...')}<div class="actions"><button class="btn" id="format">Format JSON</button><button class="btn secondary" id="minify">Minify JSON</button></div>${result}`;
+case'base64':case'url':case'html':return `${ta()}<div class="actions"><button class="btn" id="encode">Encode</button><button class="btn secondary" id="decode">Decode</button></div>${result}`;
+case'password':return `<div class="toolarea"><div><div class="field"><label>Password length</label><input id="length" type="number" min="4" max="128" value="18"></div><div class="field"><label><input type="checkbox" id="upper" checked> Uppercase letters</label><label><input type="checkbox" id="lower" checked> Lowercase letters</label><label><input type="checkbox" id="numbers" checked> Numbers</label><label><input type="checkbox" id="symbols" checked> Symbols</label></div><button class="btn" id="generate">Generate password</button></div>${result}</div>`;
+case'age':return `<div class="field"><label>Date of birth</label><input type="date" id="dob"></div><button class="btn" id="calculate">Calculate age</button>${result}`;
+case'percent':return `<div class="toolarea"><div class="field"><label>Percentage (%)</label><input type="number" id="percent" placeholder="e.g. 20"></div><div class="field"><label>Number</label><input type="number" id="number" placeholder="e.g. 150"></div></div><button class="btn" id="calculate">Calculate</button>${result}`;
+case'bmi':return `<div class="toolarea"><div class="field"><label>Weight (kg)</label><input type="number" id="weight" placeholder="e.g. 65"></div><div class="field"><label>Height (cm)</label><input type="number" id="height" placeholder="e.g. 170"></div></div><button class="btn" id="calculate">Calculate BMI</button>${result}<p class="hint">BMI is a rough screening measure, not a medical diagnosis.</p>`;
+case'units':return `<div class="toolarea"><div class="field"><label>Value</label><input type="number" id="value" value="1"></div><div class="field"><label>Convert</label><select id="conversion"><option value="m-ft">Meters → Feet</option><option value="ft-m">Feet → Meters</option><option value="km-mi">Kilometers → Miles</option><option value="mi-km">Miles → Kilometers</option><option value="cm-in">Centimeters → Inches</option><option value="in-cm">Inches → Centimeters</option></select></div></div><button class="btn" id="calculate">Convert</button>${result}`;
+case'temp':return `<div class="toolarea"><div class="field"><label>Value</label><input type="number" id="value" value="25"></div><div class="field"><label>From</label><select id="from"><option>Celsius</option><option>Fahrenheit</option><option>Kelvin</option></select><label style="margin-top:10px">To</label><select id="to"><option>Fahrenheit</option><option>Celsius</option><option>Kelvin</option></select></div></div><button class="btn" id="calculate">Convert</button>${result}`;
+case'image':return `<p class="hint">Choose an image. It is processed locally in your browser; it is not uploaded to a server.</p><div class="field"><label>Image file</label><input type="file" id="file" accept="image/*"></div><div class="toolarea"><div class="field"><label>Output width (px, optional)</label><input type="number" id="width" placeholder="Keep original"></div><div class="field"><label>JPEG quality (0.1–1)</label><input type="number" id="quality" min=".1" max="1" step=".1" value=".8"></div></div><button class="btn" id="compress">Compress / Resize</button><div id="imageResult" class="field"></div>`;
+case'qr':return `<div class="field"><label>Text or URL</label><input id="qrtext" placeholder="https://example.com"></div><button class="btn" id="makeqr">Generate QR code</button><div id="qrcode" style="margin-top:20px"></div><p class="hint">QR generation uses a free third-party JavaScript library loaded from a CDN.</p>`;
+}
+}
+function setResult(s){document.getElementById('result').textContent=s}
+function copyResult(){let r=document.getElementById('result');if(r)navigator.clipboard?.writeText(r.textContent).then(()=>alert('Copied!')).catch(()=>alert('Copy not available; select the result and copy it.'))}
+function wire(id){
+const input=document.getElementById('input');
+if(id==='word'){input.addEventListener('input',()=>{let s=input.value;document.getElementById('stats').textContent=`Words: ${(s.trim().match(/\S+/g)||[]).length}\nCharacters: ${s.length}\nCharacters (no spaces): ${s.replace(/\s/g,'').length}\nSentences: ${(s.match(/[.!?]+/g)||[]).length}\nParagraphs: ${s.trim()?s.trim().split(/\n\s*\n/).length:0}`})}
+if(id==='case'){document.querySelectorAll('[data-case]').forEach(b=>b.onclick=()=>{let s=input.value;let c=b.dataset.case;if(c==='upper')s=s.toUpperCase();if(c==='lower')s=s.toLowerCase();if(c==='title')s=s.toLowerCase().replace(/\b\w/g,x=>x.toUpperCase());if(c==='sentence')s=s.toLowerCase().replace(/(^\s*\w|[.!?]\s+\w)/g,x=>x.toUpperCase());setResult(s)})}
+if(id==='duplicates')document.getElementById('run').onclick=()=>setResult([...new Set(input.value.split(/\r?\n/))].join('\n'));
+if(id==='reverse'){document.getElementById('run').onclick=()=>setResult([...input.value].reverse().join(''));document.getElementById('words').onclick=()=>setResult(input.value.trim().split(/\s+/).reverse().join(' '))}
+if(id==='json'){document.getElementById('format').onclick=()=>{try{setResult(JSON.stringify(JSON.parse(input.value),null,2))}catch(e){setResult('Invalid JSON: '+e.message)}};document.getElementById('minify').onclick=()=>{try{setResult(JSON.stringify(JSON.parse(input.value)))}catch(e){setResult('Invalid JSON: '+e.message)}}}
+if(['base64','url','html'].includes(id)){
+const enc=s=>id==='base64'?btoa(unescape(encodeURIComponent(s))):id==='url'?encodeURIComponent(s):s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dec=s=>id==='base64'?decodeURIComponent(escape(atob(s))):id==='url'?decodeURIComponent(s):{ 'amp':'&','lt':'<','gt':'>','quot':'"','#39':"'" }&&s.replace(/&(amp|lt|gt|quot|#39);/g,(_,k)=>({'amp':'&','lt':'<','gt':'>','quot':'"','#39':"'"})[k]);
+document.getElementById('encode').onclick=()=>{try{setResult(enc(input.value))}catch(e){setResult('Could not encode: '+e.message)}};document.getElementById('decode').onclick=()=>{try{setResult(dec(input.value))}catch(e){setResult('Could not decode: '+e.message)}}
+}
+if(document.getElementById('copy'))document.getElementById('copy').onclick=copyResult;
+if(id==='password')document.getElementById('generate').onclick=()=>{let chars='';if(document.getElementById('upper').checked)chars+='ABCDEFGHIJKLMNOPQRSTUVWXYZ';if(document.getElementById('lower').checked)chars+='abcdefghijklmnopqrstuvwxyz';if(document.getElementById('numbers').checked)chars+='0123456789';if(document.getElementById('symbols').checked)chars+='!@#$%^&*()-_=+[]{}?';let n=Math.max(4,Math.min(128,Number(document.getElementById('length').value)||18));if(!chars)return setResult('Select at least one character set.');let a=new Uint32Array(n);crypto.getRandomValues(a);setResult([...a].map(x=>chars[x%chars.length]).join(''))};
+if(id==='age')document.getElementById('calculate').onclick=()=>{let d=new Date(document.getElementById('dob').value+'T00:00:00');if(!document.getElementById('dob').value||d>new Date())return setResult('Enter a valid date of birth.');let n=new Date(),y=n.getFullYear()-d.getFullYear(),m=n.getMonth()-d.getMonth(),day=n.getDate()-d.getDate();if(day<0){m--;day+=new Date(n.getFullYear(),n.getMonth(),0).getDate()}if(m<0){y--;m+=12}setResult(`${y} years, ${m} months, ${day} days`)};
+if(id==='percent')document.getElementById('calculate').onclick=()=>{let p=Number(document.getElementById('percent').value),n=Number(document.getElementById('number').value);setResult(`${p}% of ${n} = ${(p*n/100).toLocaleString()}`)};
+if(id==='bmi')document.getElementById('calculate').onclick=()=>{let w=Number(document.getElementById('weight').value),h=Number(document.getElementById('height').value)/100;if(w<=0||h<=0)return setResult('Enter a valid weight and height.');let bmi=w/(h*h),label=bmi<18.5?'Below typical range':bmi<25?'Typical range':bmi<30?'Above typical range':'High range';setResult(`BMI: ${bmi.toFixed(1)}\nCategory: ${label}`)};
+if(id==='units')document.getElementById('calculate').onclick=()=>{let v=Number(document.getElementById('value').value),c=document.getElementById('conversion').value,f={'m-ft':3.28084,'ft-m':1/3.28084,'km-mi':.621371,'mi-km':1/.621371,'cm-in':.393701,'in-cm':1/.393701}[c];setResult((v*f).toLocaleString(undefined,{maximumFractionDigits:6}))};
+if(id==='temp')document.getElementById('calculate').onclick=()=>{let v=Number(document.getElementById('value').value),f=document.getElementById('from').value,t=document.getElementById('to').value,c=f==='Celsius'?v:f==='Fahrenheit'?(v-32)*5/9:v-273.15,k=t==='Celsius'?c:t==='Fahrenheit'?c*9/5+32:c+273.15;setResult(`${k.toFixed(2)} ${t}`)};
+if(id==='image')document.getElementById('compress').onclick=()=>{let file=document.getElementById('file').files[0];if(!file)return alert('Choose an image first.');let img=new Image(),url=URL.createObjectURL(file);img.onload=()=>{let w=Number(document.getElementById('width').value)||img.width,h=Math.round(img.height*w/img.width),canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;canvas.getContext('2d').drawImage(img,0,0,w,h);canvas.toBlob(blob=>{let out=URL.createObjectURL(blob),size=(blob.size/1024).toFixed(1);document.getElementById('imageResult').innerHTML=`<p>New size: ${size} KB</p><a class="btn" href="${out}" download="compressed-image.jpg">Download image</a>`},'image/jpeg',Math.max(.1,Math.min(1,Number(document.getElementById('quality').value)||.8)));URL.revokeObjectURL(url)};img.src=url};
+if(id==='qr')document.getElementById('makeqr').onclick=()=>{let v=document.getElementById('qrtext').value.trim();if(!v)return alert('Enter text or a URL.');let box=document.getElementById('qrcode');box.innerHTML='';if(!window.QRCode){let s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';s.onload=()=>new QRCode(box,{text:v,width:200,height:200});s.onerror=()=>box.textContent='QR library could not load. Check your internet connection.';document.head.appendChild(s)}else new QRCode(box,{text:v,width:200,height:200})};
+}
+</script>
+</body>
+</html>
